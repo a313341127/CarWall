@@ -17,7 +17,7 @@
 
 ## 下载与自签
 
-在 [Releases](../../releases) 里下载最新的 `CarWall-v59-unsigned.ipa`，然后自行签名：
+在 [Releases](../../releases/latest) 里下载最新的 `CarWall-v59-unsigned.ipa`，然后自行签名：
 
 - **AltStore / Sidekick**：导入 ipa，用你自己的 Apple ID 签名
 - **Sideloadly**：填入 Apple ID 后把 ipa 拖进去
