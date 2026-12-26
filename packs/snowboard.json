@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "note": "Snowboard 主题源 · 按已装 App 逐图标下载",
+ "themes": [
+  {
+   "id": "smartisan",
+   "name": "Smartisan OS 锤子",
+   "author": "Sunbelife",
+   "desc": "拟物精致 · 2266 枚图标",
+   "count": 2235,
+   "cn": [
+    "微信",
+    "QQ",
+    "酷狗",
+    "微博",
+    "抖音",
+    "B站",
+    "小红书",
+    "网易云",
+    "QQ音乐",
+    "拼多多",
+    "饿了么",
+    "闲鱼",
+    "知乎",
+    "夸克"
+   ],
+   "manifest": "packs/sb-smartisan.json"
+  }
+ ]
+}
