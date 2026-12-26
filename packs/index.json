@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "packs": [
     {
       "id": "aurora",
@@ -44,6 +44,70 @@
         "bottom": "#140503",
         "glyph": "#ff6a4d"
       }
+    },
+    {
+      "id": "original",
+      "name": "原彩真图",
+      "author": "CarWall 官方",
+      "sub": "真实图标",
+      "kind": "art",
+      "style": {
+        "top": "#ffffff",
+        "bottom": "#e6e6e6",
+        "glyph": "#ffffff"
+      }
+    },
+    {
+      "id": "amber",
+      "name": "琥珀暖金",
+      "author": "CarWall 官方",
+      "sub": "真彩罩色",
+      "kind": "tint",
+      "style": {
+        "top": "#ffbe66",
+        "bottom": "#e07800",
+        "glyph": "#ffd9a0"
+      },
+      "tint": 0.6
+    },
+    {
+      "id": "ocean",
+      "name": "深海蓝",
+      "author": "CarWall 官方",
+      "sub": "真彩罩色",
+      "kind": "tint",
+      "style": {
+        "top": "#66aaff",
+        "bottom": "#1a55cc",
+        "glyph": "#9cc8ff"
+      },
+      "tint": 0.6
+    },
+    {
+      "id": "violet",
+      "name": "霓虹紫",
+      "author": "CarWall 官方",
+      "sub": "真彩罩色",
+      "kind": "tint",
+      "style": {
+        "top": "#c07aff",
+        "bottom": "#7a2be0",
+        "glyph": "#d9b3ff"
+      },
+      "tint": 0.55
+    },
+    {
+      "id": "forest",
+      "name": "森林绿",
+      "author": "CarWall 官方",
+      "sub": "真彩罩色",
+      "kind": "tint",
+      "style": {
+        "top": "#7ae08a",
+        "bottom": "#1f8a3d",
+        "glyph": "#b3f0c0"
+      },
+      "tint": 0.55
     }
   ]
 }

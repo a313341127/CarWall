@@ -1,0 +1,12 @@
+{
+  "id": "original",
+  "name": "原彩真图",
+  "author": "CarWall 官方",
+  "sub": "真实图标",
+  "kind": "art",
+  "style": {
+    "top": "#ffffff",
+    "bottom": "#e6e6e6",
+    "glyph": "#ffffff"
+  }
+}

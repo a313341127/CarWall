@@ -1,0 +1,13 @@
+{
+  "id": "amber",
+  "name": "琥珀暖金",
+  "author": "CarWall 官方",
+  "sub": "真彩罩色",
+  "kind": "tint",
+  "style": {
+    "top": "#ffbe66",
+    "bottom": "#e07800",
+    "glyph": "#ffd9a0"
+  },
+  "tint": 0.6
+}

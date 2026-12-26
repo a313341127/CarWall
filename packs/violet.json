@@ -1,0 +1,13 @@
+{
+  "id": "violet",
+  "name": "霓虹紫",
+  "author": "CarWall 官方",
+  "sub": "真彩罩色",
+  "kind": "tint",
+  "style": {
+    "top": "#c07aff",
+    "bottom": "#7a2be0",
+    "glyph": "#d9b3ff"
+  },
+  "tint": 0.55
+}

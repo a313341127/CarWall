@@ -1,0 +1,13 @@
+{
+  "id": "ocean",
+  "name": "深海蓝",
+  "author": "CarWall 官方",
+  "sub": "真彩罩色",
+  "kind": "tint",
+  "style": {
+    "top": "#66aaff",
+    "bottom": "#1a55cc",
+    "glyph": "#9cc8ff"
+  },
+  "tint": 0.6
+}
