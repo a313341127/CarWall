@@ -1,30 +1,75 @@
 {
- "version": 1,
- "note": "Snowboard 主题源 · 按已装 App 逐图标下载",
+ "source": "carwall-snowboard",
  "themes": [
   {
-   "id": "smartisan",
-   "name": "Smartisan OS 锤子",
+   "id": "sb-smartisan",
+   "name": "锤子拟物（国产全）",
    "author": "Sunbelife",
-   "desc": "拟物精致 · 2266 枚图标",
    "count": 2235,
-   "cn": [
-    "微信",
-    "QQ",
-    "酷狗",
-    "微博",
-    "抖音",
-    "B站",
-    "小红书",
-    "网易云",
-    "QQ音乐",
-    "拼多多",
-    "饿了么",
-    "闲鱼",
-    "知乎",
-    "夸克"
-   ],
-   "manifest": "packs/sb-smartisan.json"
+   "cn": 19,
+   "desc": "Snowboard 锤子风 · 覆盖微信/QQ/酷狗/抖音等国产 App",
+   "file": "sb-smartisan.json",
+   "repo": "Sunbelife/Snowboard-IconPack-for-Smartisan-OS"
+  },
+  {
+   "id": "sb-pure26",
+   "name": "Pure26",
+   "author": "Astear17",
+   "count": 241,
+   "cn": 0,
+   "desc": "Snowboard 主题 · 整包 241 枚",
+   "file": "sb-pure26.json",
+   "repo": "Astear17/Pure26"
+  },
+  {
+   "id": "sb-okapi-icons-bulk",
+   "name": "Okapi-Icons-Bulk",
+   "author": "JustAnOkapi",
+   "count": 219,
+   "cn": 0,
+   "desc": "Snowboard 主题 · 整包 219 枚",
+   "file": "sb-okapi-icons-bulk.json",
+   "repo": "JustAnOkapi/Okapi-Icons-Bulk"
+  },
+  {
+   "id": "sb-shitboard",
+   "name": "shitboard",
+   "author": "machineonamission",
+   "count": 118,
+   "cn": 0,
+   "desc": "Snowboard 主题 · 整包 118 枚",
+   "file": "sb-shitboard.json",
+   "repo": "machineonamission/shitboard"
+  },
+  {
+   "id": "sb-oxygenos14icons",
+   "name": "OxygenOS14Icons",
+   "author": "zero-ahmed",
+   "count": 39,
+   "cn": 0,
+   "desc": "Snowboard 主题 · 整包 39 枚",
+   "file": "sb-oxygenos14icons.json",
+   "repo": "zero-ahmed/OxygenOS14Icons"
+  },
+  {
+   "id": "sb-themeboard",
+   "name": "ThemeBoard",
+   "author": "SorenNing",
+   "count": 24,
+   "cn": 0,
+   "desc": "Snowboard 主题 · 整包 24 枚",
+   "file": "sb-themeboard.json",
+   "repo": "SorenNing/ThemeBoard"
+  },
+  {
+   "id": "sb-dope-theme",
+   "name": "dope-theme",
+   "author": "Thao-Tran",
+   "count": 20,
+   "cn": 0,
+   "desc": "Snowboard 主题 · 整包 20 枚",
+   "file": "sb-dope-theme.json",
+   "repo": "Thao-Tran/dope-theme"
   }
  ]
 }
