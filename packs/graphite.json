@@ -1,0 +1,11 @@
+{
+  "id": "graphite",
+  "name": "石墨灰",
+  "author": "CarWall 官方",
+  "sub": "低调",
+  "style": {
+    "top": "#2a2d33",
+    "bottom": "#101216",
+    "glyph": "#c9d4e0"
+  }
+}

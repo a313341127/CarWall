@@ -1,0 +1,11 @@
+{
+  "id": "lava",
+  "name": "熔岩红",
+  "author": "CarWall 官方",
+  "sub": "热烈",
+  "style": {
+    "top": "#33100c",
+    "bottom": "#140503",
+    "glyph": "#ff6a4d"
+  }
+}

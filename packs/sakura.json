@@ -1,0 +1,11 @@
+{
+  "id": "sakura",
+  "name": "樱花粉",
+  "author": "CarWall 官方",
+  "sub": "柔和",
+  "style": {
+    "top": "#33121f",
+    "bottom": "#14060c",
+    "glyph": "#ff8fb8"
+  }
+}

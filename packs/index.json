@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "aurora",
+      "name": "极光青绿",
+      "author": "CarWall 官方",
+      "sub": "清透",
+      "style": {
+        "top": "#0a2e2a",
+        "bottom": "#04120f",
+        "glyph": "#4dffd2"
+      }
+    },
+    {
+      "id": "sakura",
+      "name": "樱花粉",
+      "author": "CarWall 官方",
+      "sub": "柔和",
+      "style": {
+        "top": "#33121f",
+        "bottom": "#14060c",
+        "glyph": "#ff8fb8"
+      }
+    },
+    {
+      "id": "graphite",
+      "name": "石墨灰",
+      "author": "CarWall 官方",
+      "sub": "低调",
+      "style": {
+        "top": "#2a2d33",
+        "bottom": "#101216",
+        "glyph": "#c9d4e0"
+      }
+    },
+    {
+      "id": "lava",
+      "name": "熔岩红",
+      "author": "CarWall 官方",
+      "sub": "热烈",
+      "style": {
+        "top": "#33100c",
+        "bottom": "#140503",
+        "glyph": "#ff6a4d"
+      }
+    }
+  ]
+}

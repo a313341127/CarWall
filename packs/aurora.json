@@ -1,0 +1,11 @@
+{
+  "id": "aurora",
+  "name": "极光青绿",
+  "author": "CarWall 官方",
+  "sub": "清透",
+  "style": {
+    "top": "#0a2e2a",
+    "bottom": "#04120f",
+    "glyph": "#4dffd2"
+  }
+}
