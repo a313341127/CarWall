@@ -1,75 +1,85 @@
 {
- "source": "carwall-snowboard",
+ "version": 2,
+ "note": "Snowboard 主题源 · 整包下载",
  "themes": [
   {
-   "id": "sb-smartisan",
+   "id": "smartisan",
    "name": "锤子拟物（国产全）",
    "author": "Sunbelife",
+   "desc": "Snowboard 主题 · 整包 2235 枚",
    "count": 2235,
-   "cn": 19,
-   "desc": "Snowboard 锤子风 · 覆盖微信/QQ/酷狗/抖音等国产 App",
-   "file": "sb-smartisan.json",
-   "repo": "Sunbelife/Snowboard-IconPack-for-Smartisan-OS"
+   "cn": [
+    "微信",
+    "QQ",
+    "抖音",
+    "微博",
+    "小红书",
+    "网易云",
+    "QQ音乐",
+    "拼多多",
+    "闲鱼",
+    "知乎",
+    "夸克",
+    "豆瓣",
+    "百度网盘",
+    "TIM",
+    "微视"
+   ],
+   "manifest": "packs/sb-smartisan.json"
   },
   {
-   "id": "sb-pure26",
-   "name": "Pure26",
+   "id": "pure26",
+   "name": "Pure26 纯净",
    "author": "Astear17",
+   "desc": "Snowboard 主题 · 整包 216 枚",
    "count": 216,
-   "cn": 0,
-   "desc": "Snowboard 主题 · 整包 241 枚",
-   "file": "sb-pure26.json",
-   "repo": "Astear17/Pure26"
+   "cn": [],
+   "manifest": "packs/sb-pure26.json"
   },
   {
-   "id": "sb-okapi-icons-bulk",
-   "name": "Okapi-Icons-Bulk",
+   "id": "okapi-icons-bulk",
+   "name": "Okapi 多彩",
    "author": "JustAnOkapi",
+   "desc": "Snowboard 主题 · 整包 193 枚",
    "count": 193,
-   "cn": 0,
-   "desc": "Snowboard 主题 · 整包 219 枚",
-   "file": "sb-okapi-icons-bulk.json",
-   "repo": "JustAnOkapi/Okapi-Icons-Bulk"
+   "cn": [],
+   "manifest": "packs/sb-okapi-icons-bulk.json"
   },
   {
-   "id": "sb-shitboard",
-   "name": "shitboard",
+   "id": "shitboard",
+   "name": "Shitboard 手绘",
    "author": "machineonamission",
+   "desc": "Snowboard 主题 · 整包 114 枚",
    "count": 114,
-   "cn": 0,
-   "desc": "Snowboard 主题 · 整包 118 枚",
-   "file": "sb-shitboard.json",
-   "repo": "machineonamission/shitboard"
+   "cn": [],
+   "manifest": "packs/sb-shitboard.json"
   },
   {
-   "id": "sb-oxygenos14icons",
-   "name": "OxygenOS14Icons",
+   "id": "oxygenos14icons",
+   "name": "OxygenOS 14",
    "author": "zero-ahmed",
+   "desc": "Snowboard 主题 · 整包 38 枚",
    "count": 38,
-   "cn": 0,
-   "desc": "Snowboard 主题 · 整包 39 枚",
-   "file": "sb-oxygenos14icons.json",
-   "repo": "zero-ahmed/OxygenOS14Icons"
+   "cn": [],
+   "manifest": "packs/sb-oxygenos14icons.json"
   },
   {
-   "id": "sb-themeboard",
+   "id": "dope-theme",
+   "name": "Dope 简约",
+   "author": "Thao-Tran",
+   "desc": "Snowboard 主题 · 整包 18 枚",
+   "count": 18,
+   "cn": [],
+   "manifest": "packs/sb-dope-theme.json"
+  },
+  {
+   "id": "themeboard",
    "name": "ThemeBoard",
    "author": "SorenNing",
+   "desc": "Snowboard 主题 · 整包 12 枚",
    "count": 12,
-   "cn": 0,
-   "desc": "Snowboard 主题 · 整包 24 枚",
-   "file": "sb-themeboard.json",
-   "repo": "SorenNing/ThemeBoard"
-  },
-  {
-   "id": "sb-dope-theme",
-   "name": "dope-theme",
-   "author": "Thao-Tran",
-   "count": 18,
-   "cn": 0,
-   "desc": "Snowboard 主题 · 整包 20 枚",
-   "file": "sb-dope-theme.json",
-   "repo": "Thao-Tran/dope-theme"
+   "cn": [],
+   "manifest": "packs/sb-themeboard.json"
   }
  ]
 }
